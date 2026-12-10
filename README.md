@@ -1,24 +1,24 @@
-👋 Hi, I'm Sahil!
+👋 Hey, I'm Sahil!
 
-🎮 Aspiring Game Developer | Unity & C# Programmer
+\<h3 align="center">🎮 Aspiring Game Developer | Unity & C# Programmer\</h3>
 
-I'm an aspiring game developer passionate about creating interactive experiences and learning game development.
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2ECC71&center=true&vCenter=true&width=600&lines=Learning+Unity+Game+Development;Exploring+C%23+Programming;Building+My+Developer+Journey](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=2ECC71\&center=true\&vCenter=true\&width=600\&lines=Learning+Unity+Game+Development;Exploring+C%23+Programming;Building+My+Developer+Journey)" alt="Typing SVG" /> \</p>
 
-🚀 About Me
+ 🚀 About Me
 
-- 🎮 Learning Game Development with Unity.
-- 💻 Learning C# Programming.
-- 🧠 Exploring Game Physics, Mathematics & Programming Logic.
-- 🛠️ Building my skills through hands-on practice.
+I'm an aspiring game developer passionate about creating interactive experiences and exploring the world of game development.
+
+- 🎮 Learning Unity Game Development.
+- 💻 Exploring C# Programming.
+- 🧠 Learning Game Physics and Mathematics.
+- 🛠️ Improving my skills through practical projects.
 - 🎯 Working towards becoming an Indie Game Developer.
 
-🧰 Skills & Tools
+ 🧰 Tech Stack & Tools
 
-- **Game Engine:** Unity
-- **Programming:** C#
-- **Version Control:** Git & GitHub
-- **IDE:** Visual Studio
-- **Currently Exploring:** Game Physics & Game Mechanics
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=unity,cs,git,github,visualstudio](https://skillicons.dev/icons?i=unity,cs,git,github,visualstudio)" />
+\</p>
 
 📚 Currently Learning
 
@@ -28,8 +28,19 @@ I'm an aspiring game developer passionate about creating interactive experiences
 - Player Movement
 - Game Mechanics
 
-🎯 My Goal
+🎯 My Goals
 
-To become a skilled game developer and create unique, enjoyable gaming experiences.
+- Build my first complete Unity game.
+- Improve my C# programming skills.
+- Learn game design and development.
+- Create and publish indie games in the future.
 
-⭐ Learning, Building, Improving — One Step at a Time.
+
+
+\<p align="center">
+&#x20; \<b>⭐ Learn • Build • Improve • Repeat\</b>
+\</p>
+
+\<p align="center">
+&#x20; Thanks for visiting my profile!
+\</p>
