@@ -1,16 +1,35 @@
-## Hi there 👋
+👋 Hi, I'm Sahil!
 
-<!--
-**sahilgames78/sahilgames78** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎮 Aspiring Game Developer | Unity & C# Programmer
 
-Here are some ideas to get you started:
+I'm an aspiring game developer passionate about creating interactive experiences and learning game development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+
+- 🎮 Learning Game Development with Unity.
+- 💻 Learning C# Programming.
+- 🧠 Exploring Game Physics, Mathematics & Programming Logic.
+- 🛠️ Building my skills through hands-on practice.
+- 🎯 Working towards becoming an Indie Game Developer.
+
+🧰 Skills & Tools
+
+- **Game Engine:** Unity
+- **Programming:** C#
+- **Version Control:** Git & GitHub
+- **IDE:** Visual Studio
+- **Currently Exploring:** Game Physics & Game Mechanics
+
+📚 Currently Learning
+
+- Unity Fundamentals
+- C# Programming
+- Rigidbody & Physics
+- Player Movement
+- Game Mechanics
+
+🎯 My Goal
+
+To become a skilled game developer and create unique, enjoyable gaming experiences.
+
+⭐ Learning, Building, Improving — One Step at a Time.
