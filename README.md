@@ -1,8 +1,9 @@
-👋 Hey, I'm Sahil!
+ 👋 Hey, I'm Sahil!
 
 \<h3 align="center">🎮 Aspiring Game Developer | Unity & C# Programmer\</h3>
 
 \<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2ECC71&center=true&vCenter=true&width=600&lines=Learning+Unity+Game+Development;Exploring+C%23+Programming;Building+My+Developer+Journey](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=2ECC71\&center=true\&vCenter=true\&width=600\&lines=Learning+Unity+Game+Development;Exploring+C%23+Programming;Building+My+Developer+Journey)" alt="Typing SVG" /> \</p>
+
 
  🚀 About Me
 
@@ -14,13 +15,13 @@ I'm an aspiring game developer passionate about creating interactive experiences
 - 🛠️ Improving my skills through practical projects.
 - 🎯 Working towards becoming an Indie Game Developer.
 
- 🧰 Tech Stack & Tools
+🧰 Tech Stack & Tools
 
-\<p align="left">
+\<p align="center">
 &#x20; \<img src="[https://skillicons.dev/icons?i=unity,cs,git,github,visualstudio](https://skillicons.dev/icons?i=unity,cs,git,github,visualstudio)" />
 \</p>
 
-📚 Currently Learning
+ 📚 Currently Learning
 
 - Unity Fundamentals
 - C# Programming
@@ -28,7 +29,7 @@ I'm an aspiring game developer passionate about creating interactive experiences
 - Player Movement
 - Game Mechanics
 
-🎯 My Goals
+ 🎯 My Goals
 
 - Build my first complete Unity game.
 - Improve my C# programming skills.
